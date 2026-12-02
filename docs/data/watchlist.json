@@ -1,10 +1,10 @@
 {
   "created_by": "trader-scanner-NSE",
-  "created_at": "2026-12-01T00:13:53Z",
+  "created_at": "2026-12-02T09:18:00Z",
   "mode": "daily",
-  "as_of": "2026-11-27 close",
+  "as_of": "2026-12-01 close",
   "universe": 200,
-  "scanned": 172,
+  "scanned": 139,
   "failed": 0,
   "source": "yahoo",
   "filters": {
@@ -14,386 +14,316 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "COFORGE",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 2071.0,
-      "close_date": "2026-11-27",
-      "rsi": 55.4,
-      "volume": 34580634
-    },
-    {
-      "symbol": "MEESHO",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 258.44,
-      "close_date": "2026-11-27",
-      "rsi": 65.3,
-      "volume": 269701973
-    },
-    {
-      "symbol": "ICICIBANK",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 1593.4,
-      "close_date": "2026-11-27",
-      "rsi": 61.0,
-      "volume": 20944847
-    },
-    {
       "symbol": "APLAPOLLO",
       "setups": [
-        "oversold",
-        "oversold_bounce"
+        "oversold"
       ],
-      "price": 1509.5,
-      "close_date": "2026-11-27",
-      "rsi": 18.6,
-      "volume": 13209498
+      "price": 1587.4,
+      "close_date": "2026-12-01",
+      "rsi": 26.8,
+      "volume": 23519636
+    },
+    {
+      "symbol": "BSE",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 4080.0,
+      "close_date": "2026-12-01",
+      "rsi": 71.4,
+      "volume": 2203511
     },
     {
       "symbol": "SBIN",
       "setups": [
         "bull_flag"
       ],
-      "price": 1123.9,
-      "close_date": "2026-11-27",
-      "rsi": 65.6,
-      "volume": 14187137
+      "price": 1135.7,
+      "close_date": "2026-12-01",
+      "rsi": 63.4,
+      "volume": 7130567
     },
     {
-      "symbol": "PIIND",
-      "setups": [
-        "oversold",
-        "oversold_bounce"
-      ],
-      "price": 1606.0,
-      "close_date": "2026-11-27",
-      "rsi": 27.4,
-      "volume": 9797126
-    },
-    {
-      "symbol": "AXISBANK",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 1380.1,
-      "close_date": "2026-11-27",
-      "rsi": 58.9,
-      "volume": 11029381
-    },
-    {
-      "symbol": "BEL",
+      "symbol": "HAL",
       "setups": [
         "breakout_20d"
       ],
-      "price": 411.45,
-      "close_date": "2026-11-27",
-      "rsi": 64.5,
-      "volume": 31875594
+      "price": 5410.0,
+      "close_date": "2026-12-01",
+      "rsi": 72.7,
+      "volume": 1488746
     },
     {
-      "symbol": "MCX",
+      "symbol": "TRENT",
       "setups": [
         "breakout_20d"
       ],
-      "price": 3900.0,
-      "close_date": "2026-11-27",
-      "rsi": 68.6,
-      "volume": 3127278
+      "price": 3325.0,
+      "close_date": "2026-12-01",
+      "rsi": 67.6,
+      "volume": 2139348
     },
     {
-      "symbol": "DIVISLAB",
+      "symbol": "KOTAKBANK",
       "setups": [
-        "bull_flag"
+        "breakout_20d"
       ],
-      "price": 11560.0,
-      "close_date": "2026-11-27",
-      "rsi": 69.8,
-      "volume": 977728
+      "price": 519.7,
+      "close_date": "2026-12-01",
+      "rsi": 70.4,
+      "volume": 12924725
+    },
+    {
+      "symbol": "SWIGGY",
+      "setups": [
+        "breakout_20d",
+        "reclaim_ma20"
+      ],
+      "price": 192.37,
+      "close_date": "2026-12-01",
+      "rsi": 50.2,
+      "volume": 26826351
     },
     {
       "symbol": "M&M",
       "setups": [
         "bull_flag"
       ],
-      "price": 3450.0,
-      "close_date": "2026-11-27",
-      "rsi": 64.5,
-      "volume": 2973041
+      "price": 3422.0,
+      "close_date": "2026-12-01",
+      "rsi": 60.3,
+      "volume": 1496878
     },
     {
-      "symbol": "GODFRYPHLP",
+      "symbol": "BHEL",
       "setups": [
-        "reclaim_ma20"
+        "breakout_20d"
       ],
-      "price": 1797.0,
-      "close_date": "2026-11-27",
-      "rsi": 50.9,
-      "volume": 4558443
+      "price": 446.35,
+      "close_date": "2026-12-01",
+      "rsi": 60.9,
+      "volume": 8607733
     },
     {
-      "symbol": "MARUTI",
+      "symbol": "BEL",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 419.55,
+      "close_date": "2026-12-01",
+      "rsi": 68.8,
+      "volume": 8668678
+    },
+    {
+      "symbol": "PNB",
       "setups": [
         "bull_flag"
       ],
-      "price": 13765.0,
-      "close_date": "2026-11-27",
-      "rsi": 66.2,
-      "volume": 564094
+      "price": 150.14,
+      "close_date": "2026-12-01",
+      "rsi": 70.0,
+      "volume": 21813712
     },
     {
-      "symbol": "GVT&D",
+      "symbol": "HINDUNILVR",
       "setups": [
-        "reclaim_ma20"
+        "breakout_20d"
       ],
-      "price": 4263.0,
-      "close_date": "2026-11-27",
-      "rsi": 53.3,
-      "volume": 1368787
+      "price": 2176.0,
+      "close_date": "2026-12-01",
+      "rsi": 70.8,
+      "volume": 1146111
     },
     {
       "symbol": "BANKBARODA",
       "setups": [
         "bull_flag"
       ],
-      "price": 274.9,
-      "close_date": "2026-11-27",
-      "rsi": 63.2,
-      "volume": 19939763
+      "price": 277.5,
+      "close_date": "2026-12-01",
+      "rsi": 61.9,
+      "volume": 8759512
+    },
+    {
+      "symbol": "UNIONBANK",
+      "setups": [
+        "bull_flag"
+      ],
+      "price": 215.85,
+      "close_date": "2026-12-01",
+      "rsi": 67.9,
+      "volume": 10661650
     },
     {
       "symbol": "POLICYBZR",
       "setups": [
         "breakout_20d"
       ],
-      "price": 1186.5,
-      "close_date": "2026-11-27",
-      "rsi": 62.0,
-      "volume": 4163942
+      "price": 1190.0,
+      "close_date": "2026-12-01",
+      "rsi": 60.8,
+      "volume": 1847426
     },
     {
-      "symbol": "PERSISTENT",
+      "symbol": "CIPLA",
       "setups": [
         "breakout_20d"
       ],
-      "price": 6320.0,
-      "close_date": "2026-11-27",
-      "rsi": 65.1,
-      "volume": 778961
+      "price": 1455.6,
+      "close_date": "2026-12-01",
+      "rsi": 66.3,
+      "volume": 1443860
     },
     {
-      "symbol": "TORNTPHARM",
+      "symbol": "INDHOTEL",
       "setups": [
         "breakout_20d"
       ],
-      "price": 5034.0,
-      "close_date": "2026-11-27",
-      "rsi": 70.7,
-      "volume": 956818
-    },
-    {
-      "symbol": "CHOLAFIN",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 1802.0,
-      "close_date": "2026-11-27",
-      "rsi": 55.1,
-      "volume": 2671756
-    },
-    {
-      "symbol": "MAXHEALTH",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 1071.3,
-      "close_date": "2026-11-27",
-      "rsi": 72.2,
-      "volume": 4315454
-    },
-    {
-      "symbol": "MANKIND",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 2689.4,
-      "close_date": "2026-11-27",
-      "rsi": 64.7,
-      "volume": 1492509
-    },
-    {
-      "symbol": "KALYANKJIL",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 659.5,
-      "close_date": "2026-11-27",
-      "rsi": 59.6,
-      "volume": 5584386
-    },
-    {
-      "symbol": "SBILIFE",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 1856.0,
-      "close_date": "2026-11-27",
-      "rsi": 65.5,
-      "volume": 1946355
-    },
-    {
-      "symbol": "BDL",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 1077.5,
-      "close_date": "2026-11-27",
-      "rsi": 54.5,
-      "volume": 2997823
-    },
-    {
-      "symbol": "LICHSGFIN",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 594.65,
-      "close_date": "2026-11-27",
-      "rsi": 61.4,
-      "volume": 5237925
-    },
-    {
-      "symbol": "MAZDOCK",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 1890.0,
-      "close_date": "2026-11-27",
-      "rsi": 50.2,
-      "volume": 1647776
-    },
-    {
-      "symbol": "HINDZINC",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 545.0,
-      "close_date": "2026-11-27",
-      "rsi": 51.8,
-      "volume": 5103654
+      "price": 918.0,
+      "close_date": "2026-12-01",
+      "rsi": 68.1,
+      "volume": 2183054
     },
     {
       "symbol": "GLENMARK",
       "setups": [
         "breakout_20d"
       ],
-      "price": 2834.9,
-      "close_date": "2026-11-27",
-      "rsi": 76.9,
-      "volume": 746231
+      "price": 2915.0,
+      "close_date": "2026-12-01",
+      "rsi": 75.6,
+      "volume": 650088
     },
     {
-      "symbol": "VOLTAS",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 1186.8,
-      "close_date": "2026-11-27",
-      "rsi": 59.6,
-      "volume": 1666286
-    },
-    {
-      "symbol": "FORTIS",
+      "symbol": "MEESHO",
       "setups": [
         "breakout_20d"
       ],
-      "price": 832.0,
-      "close_date": "2026-11-27",
-      "rsi": 60.4,
-      "volume": 2317705
+      "price": 263.6,
+      "close_date": "2026-12-01",
+      "rsi": 68.4,
+      "volume": 6405433
     },
     {
-      "symbol": "INDIANB",
+      "symbol": "MAZDOCK",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 1939.7,
+      "close_date": "2026-12-01",
+      "rsi": 55.8,
+      "volume": 709935
+    },
+    {
+      "symbol": "LICHSGFIN",
       "setups": [
         "bull_flag"
       ],
-      "price": 929.85,
-      "close_date": "2026-11-27",
-      "rsi": 60.9,
-      "volume": 1985548
+      "price": 610.65,
+      "close_date": "2026-12-01",
+      "rsi": 66.1,
+      "volume": 2241077
+    },
+    {
+      "symbol": "LICI",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 411.0,
+      "close_date": "2026-12-01",
+      "rsi": 58.6,
+      "volume": 2900730
+    },
+    {
+      "symbol": "MARICO",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 942.7,
+      "close_date": "2026-12-01",
+      "rsi": 67.7,
+      "volume": 1240106
+    },
+    {
+      "symbol": "LUPIN",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 2152.3,
+      "close_date": "2026-12-01",
+      "rsi": 70.4,
+      "volume": 534351
+    },
+    {
+      "symbol": "BIOCON",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 372.2,
+      "close_date": "2026-12-01",
+      "rsi": 59.2,
+      "volume": 3024030
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "setups": [
+        "bull_flag"
+      ],
+      "price": 1034.8,
+      "close_date": "2026-12-01",
+      "rsi": 61.0,
+      "volume": 966183
+    },
+    {
+      "symbol": "BDL",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 1136.0,
+      "close_date": "2026-12-01",
+      "rsi": 63.4,
+      "volume": 827027
     },
     {
       "symbol": "BANKINDIA",
       "setups": [
+        "breakout_20d",
         "bull_flag"
       ],
-      "price": 162.5,
-      "close_date": "2026-11-27",
-      "rsi": 69.5,
-      "volume": 10966643
-    },
-    {
-      "symbol": "MOTILALOFS",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 1222.15,
-      "close_date": "2026-11-27",
-      "rsi": 66.1,
-      "volume": 1398647
-    },
-    {
-      "symbol": "SRF",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 2559.5,
-      "close_date": "2026-11-27",
-      "rsi": 64.5,
-      "volume": 512805
-    },
-    {
-      "symbol": "360ONE",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 1230.0,
-      "close_date": "2026-11-27",
-      "rsi": 65.9,
-      "volume": 1042666
+      "price": 165.2,
+      "close_date": "2026-12-01",
+      "rsi": 71.7,
+      "volume": 4928249
     },
     {
       "symbol": "MFSL",
       "setups": [
         "bull_flag"
       ],
-      "price": 1425.0,
-      "close_date": "2026-11-27",
-      "rsi": 59.9,
-      "volume": 724485
+      "price": 1411.4,
+      "close_date": "2026-12-01",
+      "rsi": 57.3,
+      "volume": 500353
     },
     {
-      "symbol": "JINDALSTEL",
+      "symbol": "EXIDEIND",
       "setups": [
-        "reclaim_ma20"
+        "bull_flag"
       ],
-      "price": 1138.7,
-      "close_date": "2026-11-27",
-      "rsi": 55.6,
-      "volume": 806602
+      "price": 389.5,
+      "close_date": "2026-12-01",
+      "rsi": 52.8,
+      "volume": 882343
     },
     {
-      "symbol": "NLCINDIA",
+      "symbol": "IREDA",
       "setups": [
-        "reclaim_ma20"
+        "bull_flag"
       ],
-      "price": 236.51,
-      "close_date": "2026-11-27",
-      "rsi": 49.3,
-      "volume": 1532786
+      "price": 126.61,
+      "close_date": "2026-12-01",
+      "rsi": 62.1,
+      "volume": 2250062
     }
   ]
 }
