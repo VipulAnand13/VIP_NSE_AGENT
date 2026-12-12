@@ -1,10 +1,10 @@
 {
   "created_by": "trader-scanner-NSE",
-  "created_at": "2026-12-11T04:34:27Z",
+  "created_at": "2026-12-12T04:25:05Z",
   "mode": "daily",
   "as_of": "2026-12-10 close",
   "universe": 200,
-  "scanned": 70,
+  "scanned": 142,
   "failed": 0,
   "source": "yahoo",
   "filters": {
@@ -21,7 +21,7 @@
       "price": 192.8,
       "close_date": "2026-12-10",
       "rsi": 53.0,
-      "volume": 37507549
+      "volume": 242315861
     },
     {
       "symbol": "ETERNAL",
@@ -31,27 +31,27 @@
       "price": 406.65,
       "close_date": "2026-12-10",
       "rsi": 73.3,
-      "volume": 4251953
+      "volume": 20151040
     },
     {
-      "symbol": "BANKBARODA",
+      "symbol": "MCX",
       "setups": [
-        "breakout_20d"
+        "bull_flag"
       ],
-      "price": 294.8,
+      "price": 4100.0,
       "close_date": "2026-12-10",
-      "rsi": 71.7,
-      "volume": 1362282
+      "rsi": 65.9,
+      "volume": 1653231
     },
     {
-      "symbol": "BIOCON",
+      "symbol": "HAL",
       "setups": [
-        "breakout_20d"
+        "bull_flag"
       ],
-      "price": 401.3,
+      "price": 5475.0,
       "close_date": "2026-12-10",
-      "rsi": 71.8,
-      "volume": 968098
+      "rsi": 69.6,
+      "volume": 587303
     },
     {
       "symbol": "GAIL",
@@ -61,7 +61,107 @@
       "price": 201.38,
       "close_date": "2026-12-10",
       "rsi": 70.2,
-      "volume": 1713200
+      "volume": 15381272
+    },
+    {
+      "symbol": "BANKBARODA",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 294.8,
+      "close_date": "2026-12-10",
+      "rsi": 71.7,
+      "volume": 9627018
+    },
+    {
+      "symbol": "GLENMARK",
+      "setups": [
+        "bull_flag"
+      ],
+      "price": 2990.0,
+      "close_date": "2026-12-10",
+      "rsi": 69.5,
+      "volume": 839375
+    },
+    {
+      "symbol": "ENRIN",
+      "setups": [
+        "bull_flag"
+      ],
+      "price": 3414.0,
+      "close_date": "2026-12-10",
+      "rsi": 64.9,
+      "volume": 603385
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 1249.0,
+      "close_date": "2026-12-10",
+      "rsi": 62.8,
+      "volume": 1524192
+    },
+    {
+      "symbol": "PIDILITIND",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 1599.8,
+      "close_date": "2026-12-10",
+      "rsi": 56.8,
+      "volume": 1121838
+    },
+    {
+      "symbol": "BIOCON",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 401.3,
+      "close_date": "2026-12-10",
+      "rsi": 71.8,
+      "volume": 4298060
+    },
+    {
+      "symbol": "POLICYBZR",
+      "setups": [
+        "bull_flag"
+      ],
+      "price": 1226.5,
+      "close_date": "2026-12-10",
+      "rsi": 61.9,
+      "volume": 1296315
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 1283.0,
+      "close_date": "2026-12-10",
+      "rsi": 70.3,
+      "volume": 1224437
+    },
+    {
+      "symbol": "BDL",
+      "setups": [
+        "bull_flag"
+      ],
+      "price": 1133.9,
+      "close_date": "2026-12-10",
+      "rsi": 61.9,
+      "volume": 1179541
+    },
+    {
+      "symbol": "PREMIERENE",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 836.75,
+      "close_date": "2026-12-10",
+      "rsi": 47.3,
+      "volume": 1370789
     }
   ]
 }
