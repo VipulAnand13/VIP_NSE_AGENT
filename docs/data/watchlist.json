@@ -1,10 +1,10 @@
 {
   "created_by": "trader-scanner-NSE",
-  "created_at": "2026-12-21T20:22:34Z",
+  "created_at": "2026-12-22T18:06:50Z",
   "mode": "daily",
-  "as_of": "2026-12-18 close",
+  "as_of": "2026-12-22 close",
   "universe": 200,
-  "scanned": 144,
+  "scanned": 145,
   "failed": 0,
   "source": "yahoo",
   "filters": {
@@ -14,416 +14,206 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "ADANIENT",
-      "setups": [
-        "oversold"
-      ],
-      "price": 2385.8,
-      "close_date": "2026-12-18",
-      "rsi": 22.6,
-      "volume": 77944900
-    },
-    {
-      "symbol": "HAL",
+      "symbol": "LAURUSLABS",
       "setups": [
         "breakout_20d"
       ],
-      "price": 5561.5,
-      "close_date": "2026-12-18",
-      "rsi": 69.2,
-      "volume": 4060021
-    },
-    {
-      "symbol": "BSE",
-      "setups": [
-        "breakout_20d",
-        "reclaim_ma20"
-      ],
-      "price": 4317.1,
-      "close_date": "2026-12-18",
-      "rsi": 67.3,
-      "volume": 4322882
-    },
-    {
-      "symbol": "ETERNAL",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 410.25,
-      "close_date": "2026-12-18",
-      "rsi": 70.6,
-      "volume": 28715276
-    },
-    {
-      "symbol": "KALYANKJIL",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 725.8,
-      "close_date": "2026-12-18",
-      "rsi": 65.0,
-      "volume": 14384486
+      "price": 2860.0,
+      "close_date": "2026-12-22",
+      "rsi": 66.3,
+      "volume": 6064017
     },
     {
       "symbol": "WAAREEENER",
       "setups": [
         "oversold"
       ],
-      "price": 2119.0,
-      "close_date": "2026-12-18",
-      "rsi": 27.7,
-      "volume": 4221875
+      "price": 1923.5,
+      "close_date": "2026-12-22",
+      "rsi": 20.3,
+      "volume": 4290433
+    },
+    {
+      "symbol": "DIVISLAB",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 12924.0,
+      "close_date": "2026-12-22",
+      "rsi": 69.1,
+      "volume": 616700
+    },
+    {
+      "symbol": "ADANIENT",
+      "setups": [
+        "oversold",
+        "oversold_bounce"
+      ],
+      "price": 2268.3,
+      "close_date": "2026-12-22",
+      "rsi": 16.9,
+      "volume": 3412155
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 701.0,
+      "close_date": "2026-12-22",
+      "rsi": 56.2,
+      "volume": 9897515
+    },
+    {
+      "symbol": "GLENMARK",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 3330.8,
+      "close_date": "2026-12-22",
+      "rsi": 75.7,
+      "volume": 1509777
+    },
+    {
+      "symbol": "JIOFIN",
+      "setups": [
+        "oversold"
+      ],
+      "price": 201.78,
+      "close_date": "2026-12-22",
+      "rsi": 27.3,
+      "volume": 20881059
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "setups": [
+        "oversold"
+      ],
+      "price": 1053.9,
+      "close_date": "2026-12-22",
+      "rsi": 20.9,
+      "volume": 3148876
+    },
+    {
+      "symbol": "BIOCON",
+      "setups": [
+        "bull_flag"
+      ],
+      "price": 432.2,
+      "close_date": "2026-12-22",
+      "rsi": 78.8,
+      "volume": 6302573
+    },
+    {
+      "symbol": "PREMIERENE",
+      "setups": [
+        "oversold",
+        "oversold_bounce"
+      ],
+      "price": 697.25,
+      "close_date": "2026-12-22",
+      "rsi": 24.4,
+      "volume": 3058253
     },
     {
       "symbol": "PATANJALI",
       "setups": [
         "oversold"
       ],
-      "price": 311.4,
-      "close_date": "2026-12-18",
-      "rsi": 26.2,
-      "volume": 25388982
+      "price": 300.8,
+      "close_date": "2026-12-22",
+      "rsi": 24.0,
+      "volume": 6784155
     },
     {
-      "symbol": "SUNPHARMA",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 2170.8,
-      "close_date": "2026-12-18",
-      "rsi": 78.0,
-      "volume": 3357112
-    },
-    {
-      "symbol": "LT",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 4324.8,
-      "close_date": "2026-12-18",
-      "rsi": 69.3,
-      "volume": 1510346
-    },
-    {
-      "symbol": "GROWW",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 246.12,
-      "close_date": "2026-12-18",
-      "rsi": 71.8,
-      "volume": 21404899
-    },
-    {
-      "symbol": "APOLLOHOSP",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 9628.0,
-      "close_date": "2026-12-18",
-      "rsi": 71.1,
-      "volume": 529584
-    },
-    {
-      "symbol": "HINDALCO",
+      "symbol": "LICI",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 925.6,
-      "close_date": "2026-12-18",
-      "rsi": 51.7,
-      "volume": 4396396
+      "price": 410.5,
+      "close_date": "2026-12-22",
+      "rsi": 53.0,
+      "volume": 4367089
+    },
+    {
+      "symbol": "HYUNDAI",
+      "setups": [
+        "oversold"
+      ],
+      "price": 1833.3,
+      "close_date": "2026-12-22",
+      "rsi": 29.5,
+      "volume": 933785
     },
     {
       "symbol": "AUROPHARMA",
       "setups": [
         "breakout_20d"
       ],
-      "price": 1929.4,
-      "close_date": "2026-12-18",
-      "rsi": 62.8,
-      "volume": 2015465
-    },
-    {
-      "symbol": "COFORGE",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 2330.0,
-      "close_date": "2026-12-18",
-      "rsi": 69.6,
-      "volume": 1620673
-    },
-    {
-      "symbol": "INDUSINDBK",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 1015.45,
-      "close_date": "2026-12-18",
-      "rsi": 64.9,
-      "volume": 3606653
-    },
-    {
-      "symbol": "BIOCON",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 435.0,
-      "close_date": "2026-12-18",
-      "rsi": 82.1,
-      "volume": 7136721
-    },
-    {
-      "symbol": "LUPIN",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 2285.0,
-      "close_date": "2026-12-18",
-      "rsi": 74.0,
-      "volume": 1239908
-    },
-    {
-      "symbol": "PREMIERENE",
-      "setups": [
-        "oversold"
-      ],
-      "price": 730.0,
-      "close_date": "2026-12-18",
-      "rsi": 27.2,
-      "volume": 3506290
-    },
-    {
-      "symbol": "CIPLA",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 1589.5,
-      "close_date": "2026-12-18",
-      "rsi": 78.0,
-      "volume": 1530997
-    },
-    {
-      "symbol": "BANKBARODA",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 303.0,
-      "close_date": "2026-12-18",
-      "rsi": 67.2,
-      "volume": 8008523
-    },
-    {
-      "symbol": "BANKINDIA",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 171.99,
-      "close_date": "2026-12-18",
-      "rsi": 58.3,
-      "volume": 13455375
-    },
-    {
-      "symbol": "ADANIGREEN",
-      "setups": [
-        "oversold",
-        "oversold_bounce"
-      ],
-      "price": 1122.9,
-      "close_date": "2026-12-18",
-      "rsi": 27.1,
-      "volume": 2025101
-    },
-    {
-      "symbol": "MAXHEALTH",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 1142.9,
-      "close_date": "2026-12-18",
-      "rsi": 70.5,
-      "volume": 1673258
-    },
-    {
-      "symbol": "NTPC",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 322.55,
-      "close_date": "2026-12-18",
-      "rsi": 52.2,
-      "volume": 5754503
-    },
-    {
-      "symbol": "NYKAA",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 385.0,
-      "close_date": "2026-12-18",
-      "rsi": 63.1,
-      "volume": 4770993
-    },
-    {
-      "symbol": "INDIANB",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 927.35,
-      "close_date": "2026-12-18",
-      "rsi": 54.5,
-      "volume": 1894803
+      "price": 1962.1,
+      "close_date": "2026-12-22",
+      "rsi": 66.7,
+      "volume": 843762
     },
     {
       "symbol": "AMBUJACEM",
       "setups": [
         "oversold"
       ],
-      "price": 341.0,
-      "close_date": "2026-12-18",
-      "rsi": 28.7,
-      "volume": 4959994
-    },
-    {
-      "symbol": "BAJAJFINSV",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 1860.1,
-      "close_date": "2026-12-18",
-      "rsi": 53.0,
-      "volume": 693032
-    },
-    {
-      "symbol": "HINDZINC",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 546.8,
-      "close_date": "2026-12-18",
-      "rsi": 52.5,
-      "volume": 2273287
-    },
-    {
-      "symbol": "NATIONALUM",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 304.05,
-      "close_date": "2026-12-18",
-      "rsi": 48.1,
-      "volume": 4015129
-    },
-    {
-      "symbol": "MOTILALOFS",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 1316.7,
-      "close_date": "2026-12-18",
-      "rsi": 67.4,
-      "volume": 884313
+      "price": 323.7,
+      "close_date": "2026-12-22",
+      "rsi": 22.8,
+      "volume": 4273920
     },
     {
       "symbol": "PIIND",
       "setups": [
         "oversold"
       ],
-      "price": 1327.8,
-      "close_date": "2026-12-18",
-      "rsi": 25.1,
-      "volume": 850302
+      "price": 1270.0,
+      "close_date": "2026-12-22",
+      "rsi": 22.1,
+      "volume": 992025
     },
     {
-      "symbol": "MARICO",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 972.0,
-      "close_date": "2026-12-18",
-      "rsi": 65.8,
-      "volume": 1076172
-    },
-    {
-      "symbol": "JSWSTEEL",
+      "symbol": "IOC",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 1325.4,
-      "close_date": "2026-12-18",
-      "rsi": 52.9,
-      "volume": 776413
-    },
-    {
-      "symbol": "ZYDUSLIFE",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 1339.3,
-      "close_date": "2026-12-18",
-      "rsi": 74.1,
-      "volume": 763007
-    },
-    {
-      "symbol": "NESTLEIND",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 1318.1,
-      "close_date": "2026-12-18",
-      "rsi": 55.7,
-      "volume": 761874
+      "price": 145.09,
+      "close_date": "2026-12-22",
+      "rsi": 52.5,
+      "volume": 7050204
     },
     {
       "symbol": "UPL",
       "setups": [
         "oversold"
       ],
-      "price": 502.15,
-      "close_date": "2026-12-18",
-      "rsi": 29.9,
-      "volume": 1892945
+      "price": 489.0,
+      "close_date": "2026-12-22",
+      "rsi": 26.1,
+      "volume": 1392506
     },
     {
-      "symbol": "FORTIS",
+      "symbol": "ATGL",
       "setups": [
-        "breakout_20d"
+        "oversold"
       ],
-      "price": 909.55,
-      "close_date": "2026-12-18",
-      "rsi": 66.2,
-      "volume": 960192
+      "price": 491.8,
+      "close_date": "2026-12-22",
+      "rsi": 15.9,
+      "volume": 1102927
     },
     {
-      "symbol": "OIL",
+      "symbol": "M&MFIN",
       "setups": [
-        "reclaim_ma20"
+        "oversold"
       ],
-      "price": 431.5,
-      "close_date": "2026-12-18",
-      "rsi": 48.0,
-      "volume": 806263
-    },
-    {
-      "symbol": "TATACAP",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 343.45,
-      "close_date": "2026-12-18",
-      "rsi": 54.5,
-      "volume": 891792
-    },
-    {
-      "symbol": "NLCINDIA",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 229.78,
-      "close_date": "2026-12-18",
-      "rsi": 49.6,
-      "volume": 1155788
+      "price": 256.25,
+      "close_date": "2026-12-22",
+      "rsi": 27.1,
+      "volume": 1544823
     }
   ]
 }
